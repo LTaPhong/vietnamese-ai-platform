@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  vietnamese-ai:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - USE_GPU=true
+    volumes:
+      - ./models:/app/models
+      - ./data:/app/data
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]

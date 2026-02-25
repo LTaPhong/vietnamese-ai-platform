@@ -1,0 +1,29 @@
+# Core dependencies
+torch>=2.0.0
+transformers>=4.30.0
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+pydantic>=2.0.0
+
+# Speech Processing
+openai-whisper>=20231117
+TTS>=0.20.0
+
+# LLM & Quantization
+bitsandbytes>=0.41.0
+accelerate>=0.20.0
+peft>=0.4.0
+
+# Audio Processing
+librosa>=0.10.0
+soundfile>=0.12.0
+numpy>=1.24.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.31.0
+aiofiles>=23.1.0
+
+# Development
+pytest>=7.4.0
+black>=23.7.0
